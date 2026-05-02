@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@theme {
+  --color-on-secondary-fixed: #052100;
+  --color-on-primary-fixed-variant: #2e4e2e;
+  --color-inverse-on-surface: #f4f0e6;
+  --color-on-tertiary-container: #aebc94;
+  --color-on-surface: #1c1c15;
+  --color-inverse-surface: #323129;
+  --color-on-surface-variant: #424840;
+  --color-primary: #18381a;
+  --color-on-primary: #ffffff;
+  --color-tertiary-container: #404c2d;
+  --color-on-secondary-fixed-variant: #2f4f22;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline: #737970;
+  --color-primary-fixed: #c7edc1;
+  --color-on-primary-fixed: #022107;
+  --color-tertiary-fixed: #dae8be;
+  --color-tertiary: #2a3518;
+  --color-background: #fdf9ee;
+  --color-surface-container-low: #f7f3e8;
+  --color-primary-container: #2f4f2f;
+  --color-on-error: #ffffff;
+  --color-surface-dim: #dddacf;
+  --color-on-primary-container: #9bc097;
+  --color-surface-container-high: #ece8dd;
+  --color-outline-variant: #c2c8be;
+  --color-secondary-fixed: #c7eeb1;
+  --color-surface-container-highest: #e6e2d7;
+  --color-tertiary-fixed-dim: #becca3;
+  --color-on-tertiary-fixed-variant: #3f4b2c;
+  --color-surface-variant: #e6e2d7;
+  --color-surface: #fdf9ee;
+  --color-error: #ba1a1a;
+  --color-secondary-fixed-dim: #abd197;
+  --color-on-tertiary-fixed: #141f05;
+  --color-on-secondary-container: #4c6d3d;
+  --color-surface-tint: #456644;
+  --color-on-error-container: #93000a;
+  --color-error-container: #ffdad6;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #c7eeb1;
+  --color-inverse-primary: #abd0a6;
+  --color-surface-bright: #fdf9ee;
+  --color-surface-container: #f2eee3;
+  --color-on-tertiary: #ffffff;
+  --color-primary-fixed-dim: #abd0a6;
+  --color-on-background: #1c1c15;
+  --color-secondary: #466737;
+
+  --radius-sm: 0.25rem;
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+
+  --spacing-margin-safe: 32px;
+  --spacing-xl: 8rem;
+  --spacing-lg: 4rem;
+  --spacing-sm: 1rem;
+  --spacing-unit: 4px;
+  --spacing-gutter: 24px;
+  --spacing-md: 2rem;
+  --spacing-xs: 0.5rem;
+
+  --font-display-ar: "Noto Naskh Arabic", sans-serif;
+  --font-label-caps: "Manrope", sans-serif;
+  --font-headline-md: "Newsreader", serif;
+  --font-body-lg: "Noto Serif", serif;
+  --font-display-lg: "Newsreader", serif;
+  --font-body-ar: "Noto Naskh Arabic", sans-serif;
+
+  --text-display-ar: 44px;
+  --text-display-ar--line-height: 1.4;
+  --text-display-ar--font-weight: 500;
+
+  --text-label-caps: 12px;
+  --text-label-caps--line-height: 1.2;
+  --text-label-caps--letter-spacing: 0.1em;
+  --text-label-caps--font-weight: 600;
+
+  --text-headline-md: 32px;
+  --text-headline-md--line-height: 1.2;
+  --text-headline-md--font-weight: 400;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.6;
+  --text-body-lg--font-weight: 400;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 1.1;
+  --text-display-lg--letter-spacing: -0.02em;
+  --text-display-lg--font-weight: 400;
+
+  --text-body-ar: 18px;
+  --text-body-ar--line-height: 1.8;
+  --text-body-ar--font-weight: 400;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background min-h-screen flex flex-col font-body-ar selection:bg-primary-container selection:text-on-primary-container antialiased;
+  }
+}
